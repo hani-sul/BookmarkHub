@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "about": "Bookmark Hub fetch rules. The app reads this file only when fetching a link fails. How to edit: see RULES.md.",
+  "sites": [
+    {
+      "name": "Threads",
+      "hosts": ["threads.com", "threads.net"],
+      "via": "browser",
+      "fields": {
+        "text": ["regex:\"caption\":\\{[^{}]*?\"text\":\"((?:\\\\.|[^\"\\\\])*)\"", "meta:og:description"],
+        "images": ["regex:\"image_versions2\":\\{\"candidates\":\\[\\{[^{}]*?\"url\":\"((?:\\\\.|[^\"\\\\])*)\""],
+        "avatar": ["regex:\"profile_pic_url\":\"((?:\\\\.|[^\"\\\\])*)\""],
+        "site": ["meta:og:site_name"]
+      }
+    },
+    {
+      "name": "Quora",
+      "hosts": ["quora.com"],
+      "via": "browser",
+      "contentType": "ARTICLE",
+      "fields": {
+        "title": ["meta:og:title", "css:h1"],
+        "text": ["css:div.q-text", "meta:og:description"],
+        "site": ["meta:og:site_name"]
+      }
+    },
+    {
+      "name": "AliExpress",
+      "hosts": ["aliexpress.com", "aliexpress.us"],
+      "via": "browser",
+      "contentType": "IMAGE",
+      "fields": {
+        "title": ["regex:\"subject\":\"((?:\\\\.|[^\"\\\\])*)\"", "meta:og:title"],
+        "images": ["regex:\"(https://ae0[0-9]\\.alicdn\\.com/kf/[^\"]+?\\.(?:jpg|png|webp))\""],
+        "price": ["regex:\"formatedActivityPrice\":\"([^\"]+)\"", "regex:\"formatedAmount\":\"([^\"]+)\""],
+        "text": ["meta:og:description"]
+      }
+    }
+  ]
+}
