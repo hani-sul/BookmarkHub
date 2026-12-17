@@ -39,6 +39,7 @@
 | 📖 **اقرأ المقال كاملاً** | صفحة قراءة مريحة للمقالات، بدون إعلانات. |
 | 🔎 **بحث ذكي** | ابحث بالعنوان أو النص أو اسم المنصة أو الموقع، بالعربي أو الإنجليزي. |
 | ✨ **ذكاء اصطناعي (اختياري)** | ملخّص، ترجمة، وتفريغ كلام المقطع إلى نص — بمفتاحك أنت. |
+| ✍🏽 **المحتوى اليدوي** | احفظ أي شي بدون رابط: نص، صور، فيديو أو مقطع صوتي، ويبقى في جوالك بس. |
 | 💬 **محفوظات المحادثات** | احفظ رسائل وصور وملفات واتساب وتيليجرام مع ملخّص. |
 | 🌅 **فائدة اليوم** | عنصر من محفوظاتك كل يوم عشان ترجع له. |
 | 🪟 **ويدجت زجاجي** | محفوظاتك على الشاشة الرئيسية، يتحدّث مرة باليوم. |
@@ -49,6 +50,8 @@
 ### المنصات المدعومة
 
 <img src="assets/platforms.png" alt="المنصات المدعومة">
+
+> 💡 **ملاحظة:** بعض المواقع، مثل Quora وReddit، تمنع أحياناً الجلب التلقائي، فما يوصل نصّها أو صورها كاملة. عشان كذا أضفنا «المحتوى اليدوي» ✍🏽: انسخ النص والصور وأضفها بنفسك.
 
 ### طريقة التثبيت
 
@@ -94,6 +97,7 @@ We all save things: a YouTube video, a TikTok, a post on X or Instagram, an arti
 | 📖 **Full article reader** | A clean, ad-free reading view. |
 | 🔎 **Smart search** | By title, text, platform or site name — in Arabic or English. |
 | ✨ **AI (optional)** | Summary, translation and video-to-text — with your own key. |
+| ✍🏽 **Manual content** | Save anything without a link: text, pictures, a video or a sound clip, kept only on your phone. |
 | 💬 **Chat saves** | Keep WhatsApp and Telegram messages, photos and files with a summary. |
 | 🌅 **Daily pick** | One of your saves every day, so you actually come back to it. |
 | 🪟 **Glass widget** | Your saves on the home screen, refreshed once a day. |
@@ -104,6 +108,8 @@ We all save things: a YouTube video, a TikTok, a post on X or Instagram, an arti
 ### Supported platforms
 
 <img src="assets/platforms-en.png" alt="Supported platforms">
+
+> 💡 **Note:** some sites, like Quora and Reddit, sometimes block automatic fetching, so their text or pictures may not come through fully. That is why there is “Manual content” ✍🏽: copy the text and pictures and add them yourself.
 
 YouTube · TikTok · Instagram · X · LinkedIn · Shopping (Amazon, noon, AliExpress) · Chats (WhatsApp, Telegram) · other sites (Reddit, Threads, Bluesky, Facebook, Quora, blogs and news…).
 
