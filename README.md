@@ -11,10 +11,6 @@
 [![Download](https://img.shields.io/badge/Download-1.0.0-7FD6C6?style=for-the-badge&logo=android&logoColor=white&labelColor=0B0F17)](https://github.com/hani-sul/BookmarkHub/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20%E2%98%95-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0B0F17)](https://ko-fi.com/hanisul/5)
 
-<br>
-
-<img src="assets/screens.png" alt="Bookmark Hub screens: home, item page, settings and widget">
-
 [العربية](#العربية) · [English](#english)
 
 </div>
@@ -24,6 +20,8 @@
 <div dir="rtl">
 
 ## العربية
+
+<img src="assets/screens.png" alt="شاشات Bookmark Hub: الرئيسية، صفحة العنصر، الإعدادات، الويدجت">
 
 ### وش هو التطبيق؟
 
@@ -78,6 +76,8 @@
 
 ## English
 
+<img src="assets/screens-en.png" alt="Bookmark Hub screens: home, item page, settings and widget">
+
 ### What is it?
 
 We all save things: a YouTube video, a TikTok, a post on X or Instagram, an article, a product to buy later, an important WhatsApp message… and each one gets lost inside its own app.
@@ -102,6 +102,8 @@ We all save things: a YouTube video, a TikTok, a post on X or Instagram, an arti
 | 💾 **Backup** | One file with everything; keep it in Drive or send it to yourself. |
 
 ### Supported platforms
+
+<img src="assets/platforms.png" alt="Supported platforms">
 
 YouTube · TikTok · Instagram · X · LinkedIn · Shopping (Amazon, noon, AliExpress) · Chats (WhatsApp, Telegram) · other sites (Reddit, Threads, Bluesky, Facebook, Quora, blogs and news…).
 
