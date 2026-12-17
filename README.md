@@ -8,7 +8,7 @@
 
 **All your saves in one place — keep them, find them, learn from them**
 
-[![Download](https://img.shields.io/badge/Download-1.0.0-7FD6C6?style=for-the-badge&logo=android&logoColor=white&labelColor=0B0F17)](https://github.com/hani-sul/BookmarkHub/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Latest-7FD6C6?style=for-the-badge&logo=android&logoColor=white&labelColor=0B0F17)](https://github.com/hani-sul/BookmarkHub/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20%E2%98%95-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0B0F17)](https://ko-fi.com/hanisul/5)
 
 [العربية](#العربية) · [English](#english)
@@ -53,7 +53,7 @@
 ### طريقة التثبيت
 
 1. افتح [صفحة التحميل](https://github.com/hani-sul/BookmarkHub/releases/latest) من جوالك.
-2. اضغط على ملف **BookmarkHub-1.0.0.apk** تحت «Assets» وحمّله.
+2. تحت «Assets» اضغط على ملف التطبيق اللي ينتهي بـ **.apk** (مثل BookmarkHub-…apk) وحمّله.
 3. افتح الملف بعد ما يخلص التحميل.
 4. إذا طلب الجوال إذن «تثبيت تطبيقات غير معروفة»، اسمح للمتصفح مرة وحدة.
 5. اضغط «تثبيت»… وخلاص 🎉
@@ -103,14 +103,14 @@ We all save things: a YouTube video, a TikTok, a post on X or Instagram, an arti
 
 ### Supported platforms
 
-<img src="assets/platforms.png" alt="Supported platforms">
+<img src="assets/platforms-en.png" alt="Supported platforms">
 
 YouTube · TikTok · Instagram · X · LinkedIn · Shopping (Amazon, noon, AliExpress) · Chats (WhatsApp, Telegram) · other sites (Reddit, Threads, Bluesky, Facebook, Quora, blogs and news…).
 
 ### Install
 
 1. Open the [download page](https://github.com/hani-sul/BookmarkHub/releases/latest) on your phone.
-2. Tap **BookmarkHub-1.0.0.apk** under “Assets”.
+2. Under “Assets”, tap the app file ending in **.apk** (like BookmarkHub-…apk).
 3. Open the file when the download finishes.
 4. If asked, allow your browser to “install unknown apps” (once).
 5. Tap “Install” — done 🎉
